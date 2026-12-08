@@ -1,0 +1,6 @@
+{
+  "model": "gpt-5-nano",
+  "static_dir": ["static", "case_theft"],
+  "state_dir": ["state_theft"],
+  "output_dir": ["output_theft"]
+}

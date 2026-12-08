@@ -1,0 +1,14 @@
+{
+  "id": "doorway",
+  "name": "店門口",
+  "description": "",
+  "clues": [
+    {
+      "clue_id": "clue_coin",
+      "name": "散落在雪地上的幾枚銅板",
+      "probability": 0.5,
+      "fail_text": "天色昏暗，街道上人群熙來攘往，門口的雪地上布滿紛亂的腳印，很難看出來什麼。",
+      "description": "幾枚沾著冰晶的一便士硬幣。"
+    }
+  ]
+}

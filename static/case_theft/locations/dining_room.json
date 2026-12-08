@@ -1,0 +1,14 @@
+{
+  "id": "dining_room",
+  "name": "餐廳廳堂",
+  "description": "今天是聖誕節，客人幾乎都買完烤鵝就趕著回家了，店內一片冷清。",
+  "clues": [
+    {
+      "clue_id": "clue_pipe",
+      "name": "一支長長的木頭菸斗",
+      "probability": 0.5,
+      "fail_text": "壁爐裡的火光微弱，幾乎看不見四周。",
+      "description": "沒見過的木頭菸斗，掉在櫃檯底下。"
+    }
+  ]
+}

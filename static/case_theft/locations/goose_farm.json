@@ -1,0 +1,21 @@
+{
+  "id": "goose_farm",
+  "name": "鵝舍",
+  "description": "",
+  "clues": [
+    {
+      "clue_id": "clue_handkerchief",
+      "name": "一塊白手帕",
+      "probability": 0.1,
+      "fail_text": "鵝舍深處似乎有什麼東西，但是被躁動鵝隻們拍動的翅膀擋住，根本看不到。",
+      "description": "一塊似乎有點眼熟的白手帕，上面被鵝隻踩了幾個腳印。"
+    },
+    {
+      "clue_id": "clue_tavern_owner",
+      "name": "一名昏迷的男子",
+      "probability": 0.8,
+      "fail_text": "鵝舍深處似乎有什麼東西，但是被躁動鵝隻們拍動的翅膀擋住，根本看不到。",
+      "description": "一名失去意識的中年男子躺在鵝舍的乾草地板上，穿著打扮像是勞動階級。從醫學角度看並無大礙，也沒有明顯外傷。"
+    }
+  ]
+}
